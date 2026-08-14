@@ -1,0 +1,14 @@
+{
+    "name": "Python 3 & Flask",
+    "build": {
+        "dockerfile": "backend_files/Dockerfile",
+        "context": "."
+    },
+    "settings": {},
+    "extensions": [
+        "ms-python.python"
+    ],
+    "forwardPorts": [7860],
+    "postCreateCommand": "pip install -r backend_files/requirements.txt",
+    "remoteUser": "root"
+}
